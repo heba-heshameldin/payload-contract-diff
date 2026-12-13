@@ -1,0 +1,28 @@
+[
+  {
+    "path": "$[\"currency\"]",
+    "kind": "removed",
+    "before": [
+      "string"
+    ],
+    "after": []
+  },
+  {
+    "path": "$[\"lines\"][*][\"qty\"]",
+    "kind": "type_changed",
+    "before": [
+      "number"
+    ],
+    "after": [
+      "string"
+    ]
+  },
+  {
+    "path": "$[\"status\"]",
+    "kind": "added",
+    "before": [],
+    "after": [
+      "string"
+    ]
+  }
+]
