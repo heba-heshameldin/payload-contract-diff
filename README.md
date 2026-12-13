@@ -4,6 +4,13 @@ Detect changes in JSON response structure without logging payload values.
 
 Python 3.10+ · MIT · Local processing · No runtime dependencies
 
+## Interactive preview
+
+Download and extract the repository, then run `python ui.py` from its root.
+Open the printed loopback URL if your browser does not launch. The example runs immediately. Paste text or select two UTF-8 files up to 5 MB each, choose **Compare**, and download the JSON report. **Load example** restores the sample. Stop with Ctrl+C.
+
+The viewer uses temporary files on your machine and the same Python comparison engine as the CLI. Use the CLI for automation. The viewer runs from source and is not installed by pip.
+
 ## Catch an API change before a mapping fails
 
 A supplier starts returning quantity as a string. Order IDs and SKUs change on every request, so comparing raw responses would bury the useful signal.
